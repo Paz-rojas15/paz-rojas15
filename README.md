@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hola, cómo te va? 👋
+
+Soy Maria Paz Rojas Orrego, licenciada en ciencias sociales y estudiante de Magister en Ciencia Políticas, en la Pontificia Universidad Católica de Chile
 
 <!--
 **Paz-rojas15/paz-rojas15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
