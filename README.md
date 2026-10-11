@@ -1,4 +1,4 @@
-## Hola, cómo te va? 👋
+## Hola, qué tal? 👋
 
 Soy Maria Paz Rojas Orrego, licenciada en ciencias sociales y estudiante de Magister en Ciencia Políticas, en la Pontificia Universidad Católica de Chile
 
